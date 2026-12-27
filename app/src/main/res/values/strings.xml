@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">خمّن اللاعب</string>
+    <string name="app_tagline">اختبر معرفتك بأساطير ونجوم كرة القدم</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_encyclopedia">الموسوعة</string>
+    <string name="nav_achievements">الإنجازات</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_hero_stadium">ملعب كرة قدم ليلي مضاء بالأضواء الكاشفة</string>
+    <string name="cd_trophy_banner">كأس بطولة كرة القدم الذهبي</string>
+    <string name="cd_player_jersey">قميص اللاعب</string>
+    <string name="cd_coins">العملات</string>
+    <string name="cd_streak">سلسلة الإجابات الصحيحة</string>
+    <string name="cd_hearts">المحاولات المتبقية</string>
+    <string name="cd_sound_toggle">تبديل المؤثرات الصوتية والاهتزاز</string>
+    <string name="cd_search_player">البحث عن لاعب</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="btn_play_now">ابدأ التحدي الآن</string>
+    <string name="btn_next">التالي</string>
+    <string name="btn_finish_round">عرض النتيجة</string>
+    <string name="btn_play_again">العب مجدداً</string>
+    <string name="btn_back_home">العودة للرئيسية</string>
+    <string name="btn_submit_answer">تأكيد الإجابة</string>
+    <string name="btn_skip_question">تخطي اللاعب</string>
+    <string name="hint_type_player_name">اكتب اسم اللاعب بالعربية...</string>
+    <string name="search_players_hint">ابحث عن لاعب أو منتخب...</string>
+</resources>

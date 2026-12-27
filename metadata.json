@@ -1,0 +1,6 @@
+{
+  "name": "خمّن اللاعب",
+  "description": "لعبة عربية ممتعة لتخمين أسماء أشهر لاعبي كرة القدم حول العالم والعرب عبر تلميحات ذكية وأنماط لعب متنوعة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
